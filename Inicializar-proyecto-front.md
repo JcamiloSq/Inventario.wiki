@@ -19,3 +19,5 @@ Esto instalara automaticamente todas las dependencias usadas en el proyecto.
 
 npm run start
 Iniciar el proyecto del frontend.
+
+Se utilizan componentes de MUI, para crear los componentes de la interfaz de usuario de la aplicación.
